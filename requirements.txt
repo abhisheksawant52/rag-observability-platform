@@ -1,5 +1,8 @@
-
-fastapi
-uvicorn
-prometheus-client
-opentelemetry-api
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+pydantic-settings>=2.2
+opentelemetry-api>=1.24
+opentelemetry-sdk>=1.24
+opentelemetry-exporter-otlp>=1.24
+prometheus-client>=0.20
